@@ -1,0 +1,11 @@
+scapy
+pandas
+numpy
+folium
+matplotlib
+seaborn
+gpxpy
+branca
+mac-vendor-lookup
+aiohttp
+aiofiles
